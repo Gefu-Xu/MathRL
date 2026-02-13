@@ -1,0 +1,14 @@
+# Local packages
+.local/
+
+# WandB (exclude runtime files but keep config templates)
+.wandb/*
+!.wandb/credentials
+!.wandb/project
+**/wandb/*
+
+# Cache
+.cache/
+
+# Python
+__pycache__/
